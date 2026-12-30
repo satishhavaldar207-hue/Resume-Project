@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="csrf-token" content="{{ csrf_token }}">
+  <meta name="theme-color" content="#f6f7fb">
+  <title>Resume Studio — Build your professional future</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Resume Studio home"><span class="brand-mark"><i class="fa-solid fa-shapes"></i></span><span>resume<span class="brand-light">studio</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#features">Features</a><a href="#templates">Templates</a><a href="#how">How it works</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle icon-button" id="themeToggle" aria-label="Toggle dark mode"><i class="fa-regular fa-moon"></i></button>
+      <button class="button button-quiet" id="loginOpen">Log in</button>
+      <button class="button button-primary nav-cta" id="signupOpen">Get started <i class="fa-solid fa-arrow-right"></i></button>
+      <button class="button button-quiet hidden" id="logoutBtn">Sign out</button>
+      <button class="mobile-menu icon-button" id="mobileMenu" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> Your next chapter starts here</div>
+        <h1>Build your<br><span class="gradient-text">professional future.</span></h1>
+        <p class="hero-description">Create a resume that feels like you. Turn your experience into a clear, confident story—with a little help from your AI career partner.</p>
+        <div class="hero-actions"><button class="button button-primary button-large" id="heroStart">Create your resume <i class="fa-solid fa-arrow-right"></i></button><a class="button button-outline button-large" href="#templates">Explore templates</a></div>
+        <div class="hero-proof"><div class="avatar-stack"><span>J</span><span>A</span><span>M</span><span>+</span></div><div><strong>Made for your next move</strong><small>Simple tools. Standout stories.</small></div><div class="proof-stars">★★★★★</div></div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="float-card float-card-top"><span class="float-icon lilac"><i class="fa-solid fa-wand-magic-sparkles"></i></span><span><b>AI writing partner</b><small>Your story, polished</small></span><i class="fa-solid fa-arrow-up-right-from-square tiny-arrow"></i></div>
+        <div class="resume-mockup">
+          <div class="mock-top"><span class="mock-dots"><i></i><i></i><i></i></span><span class="mock-chip">LIVE PREVIEW</span></div>
+          <div class="mock-body">
+            <div class="mock-profile"><div class="mock-avatar">JD</div><div><b>Jordan Davis</b><span>Product Designer</span></div></div>
+            <div class="mock-contact"><span><i class="fa-solid fa-envelope"></i> jordan@email.com</span><span><i class="fa-solid fa-location-dot"></i> New York, NY</span></div>
+            <div class="mock-rule"></div>
+            <div class="mock-section-title">PROFILE</div><div class="mock-line w95"></div><div class="mock-line w87"></div><div class="mock-line w70"></div>
+            <div class="mock-section-title gap-top">EXPERIENCE</div><div class="mock-job"><b>Senior Product Designer</b><small>Brightside Studio · 2022 — Now</small></div><div class="mock-line w90"></div><div class="mock-line w77"></div><div class="mock-line w62"></div>
+            <div class="mock-skills"><span>Product strategy</span><span>Figma</span><span>Research</span></div>
+          </div>
+        </div>
+        <div class="float-card float-card-bottom"><span class="completion-ring">92%</span><span><b>Looking great!</b><small>Your profile is almost ready</small></span></div>
+        <div class="sparkle sparkle-one">✦</div><div class="sparkle sparkle-two">✧</div>
+      </div>
+    </section>
+
+    <section class="logo-strip"><span>EVERY DETAIL, THOUGHT THROUGH</span><div><i class="fa-solid fa-file-lines"></i> Resume builder <i class="fa-solid fa-wand-magic-sparkles"></i> AI career helper <i class="fa-solid fa-globe"></i> Portfolio maker <i class="fa-solid fa-download"></i> Print-ready export</div></section>
+
+    <section class="section-wrap feature-section" id="features">
+      <div class="section-heading reveal"><div class="eyebrow">TOOLS THAT MOVE YOU FORWARD</div><h2>Everything you need.<br><span class="muted-heading">Nothing you don't.</span></h2><p>From your first draft to the interview invite, we've got the details covered.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-ai reveal"><div class="feature-icon purple"><i class="fa-solid fa-wand-magic-sparkles"></i></div><div class="card-kicker">YOUR CAREER CO-PILOT</div><h3>Words that work harder.</h3><p>Get thoughtful rewrites and prompts to help your experience read clearly and confidently. You stay in control of every word.</p><div class="feature-demo"><span class="demo-before">I did social media</span><i class="fa-solid fa-arrow-right"></i><span class="demo-after">Grew social engagement through a consistent content strategy</span></div></article>
+        <article class="feature-card reveal"><div class="feature-icon blue"><i class="fa-solid fa-file-circle-check"></i></div><div class="card-kicker">DESIGNED TO GET NOTICED</div><h3>A resume with presence.</h3><p>Choose from eight polished layouts and make every detail your own. Your live preview keeps up as you edit.</p><div class="template-mini"><span class="mini-sheet mini-a"></span><span class="mini-sheet mini-b"></span><span class="mini-sheet mini-c"></span><span class="mini-sheet mini-d"></span></div></article>
+        <article class="feature-card reveal"><div class="feature-icon green"><i class="fa-solid fa-globe"></i></div><div class="card-kicker">MORE THAN A DOCUMENT</div><h3>Your own corner of the web.</h3><p>Publish a shareable portfolio from your resume. Put your projects, strengths, and story in one beautiful place.</p><div class="portfolio-link"><i class="fa-solid fa-link"></i> resumestudio.site/p/your-name <i class="fa-solid fa-arrow-up-right-from-square"></i></div></article>
+      </div>
+    </section>
+
+    <section class="steps-section" id="how"><div class="section-wrap steps-inner"><div class="section-heading reveal"><div class="eyebrow">THE EASY PART</div><h2>From blank page<br>to <span class="gradient-text">ready to apply.</span></h2><p>Three simple steps to move your career story forward.</p></div><div class="steps-grid"><article class="step reveal"><span class="step-number">01</span><div class="step-icon"><i class="fa-regular fa-pen-to-square"></i></div><h3>Tell us your story</h3><p>Add your experience, education, and skills. Start with what you have—your resume can grow with you.</p></article><article class="step reveal"><span class="step-number">02</span><div class="step-icon"><i class="fa-solid fa-sparkles"></i></div><h3>Make it yours</h3><p>Pick a design and let your career co-pilot help sharpen the words. Every edit appears in your preview.</p></article><article class="step reveal"><span class="step-number">03</span><div class="step-icon"><i class="fa-solid fa-paper-plane"></i></div><h3>Put it out there</h3><p>Print or save a PDF, and share your portfolio when you're ready for your next opportunity.</p></article></div></div></section>
+
+    <section class="section-wrap templates-section" id="templates"><div class="section-heading reveal"><div class="eyebrow">A STYLE THAT FITS YOUR STORY</div><h2>Good first impressions,<br><span class="muted-heading">built in.</span></h2><p>Eight considered starting points. Customize every one in your workspace.</p></div><div class="template-gallery">
+      <button class="template-tile reveal" data-template="modern"><span class="tile-label">Modern professional</span><span class="tile-preview modern-preview"><i></i><b></b><small></small><small></small><em></em><em></em></span><span class="tile-meta">01 <i class="fa-solid fa-arrow-up-right-from-square"></i></span></button>
+      <button class="template-tile reveal" data-template="classic"><span class="tile-label">Classic corporate</span><span class="tile-preview classic-preview"><i></i><b></b><small></small><small></small><em></em></span><span class="tile-meta">02 <i class="fa-solid fa-arrow-up-right-from-square"></i></span></button>
+      <button class="template-tile reveal" data-template="minimal"><span class="tile-label">Minimalist</span><span class="tile-preview minimal-preview"><i></i><b></b><small></small><small></small><em></em></span><span class="tile-meta">03 <i class="fa-solid fa-arrow-up-right-from-square"></i></span></button>
+      <button class="template-tile reveal" data-template="creative"><span class="tile-label">Creative designer</span><span class="tile-preview creative-preview"><i></i><b></b><small></small><small></small><em></em></span><span class="tile-meta">04 <i class="fa-solid fa-arrow-up-right-from-square"></i></span></button>
+      <button class="template-tile reveal" data-template="student"><span class="tile-label">Student resume</span><span class="tile-preview student-preview"><i></i><b></b><small></small><small></small><em></em></span><span class="tile-meta">05 <i class="fa-solid fa-arrow-up-right-from-square"></i></span></button>
+      <button class="template-tile reveal" data-template="fresher"><span class="tile-label">Fresher resume</span><span class="tile-preview fresher-preview"><i></i><b></b><small></small><small></small><em></em></span><span class="tile-meta">06 <i class="fa-solid fa-arrow-up-right-from-square"></i></span></button>
+      <button class="template-tile reveal" data-template="technical"><span class="tile-label">Technical resume</span><span class="tile-preview technical-preview"><i></i><b></b><small></small><small></small><em></em></span><span class="tile-meta">07 <i class="fa-solid fa-arrow-up-right-from-square"></i></span></button>
+      <button class="template-tile reveal" data-template="executive"><span class="tile-label">Executive resume</span><span class="tile-preview executive-preview"><i></i><b></b><small></small><small></small><em></em></span><span class="tile-meta">08 <i class="fa-solid fa-arrow-up-right-from-square"></i></span></button>
+    </div></section>
+
+    <section class="quote-section"><div class="section-wrap quote-inner reveal"><div class="quote-stars">★★★★★</div><blockquote>“I finally have a resume that sounds like me—only more confident. The editor made the whole process feel easy.”</blockquote><div class="quote-author"><span class="quote-avatar">SK</span><span><b>Sam K.</b><small>Early-career marketer</small></span></div></div></section>
+    <section class="final-cta section-wrap"><div class="cta-panel reveal"><div class="cta-orb"></div><div class="eyebrow">YOUR NEXT CHAPTER IS WAITING</div><h2>Ready to make<br>your mark?</h2><p>Your next opportunity starts with a story worth sharing.</p><button class="button button-white button-large" id="bottomStart">Start building for free <i class="fa-solid fa-arrow-right"></i></button><div class="cta-note"><i class="fa-solid fa-check"></i> Free to get started <i class="fa-solid fa-check"></i> Your data stays yours</div></div></section>
+  </main>
+  <footer class="footer"><div class="footer-main"><a class="brand" href="#home"><span class="brand-mark"><i class="fa-solid fa-shapes"></i></span><span>resume<span class="brand-light">studio</span></span></a><p>A little more confidence for your next big thing.</p><div class="social-links"><a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a><a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="https://www.x.com/" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a></div></div><div class="footer-bottom"><span>© 2026 Resume Studio. Made for what's next.</span><span>Thoughtful tools for your professional story.</span></div></footer>
+
+  <section class="workspace hidden" id="workspace">
+    <div class="workspace-top"><div><div class="eyebrow">YOUR WORKSPACE</div><h2>Good to see you, <span id="welcomeName">there</span> <span class="wave">✦</span></h2><p>Ready to make your next move?</p></div><button class="button button-primary" id="newResume"><i class="fa-solid fa-plus"></i> Create a resume</button></div>
+    <div class="stats-grid"><div class="stat-card"><span class="stat-icon purple"><i class="fa-regular fa-file-lines"></i></span><span><small>RESUMES CREATED</small><b id="resumeCount">0</b></span></div><div class="stat-card"><span class="stat-icon blue"><i class="fa-solid fa-check-double"></i></span><span><small>PROFILE COMPLETION</small><b id="completion">0%</b></span><span class="stat-bar"><i id="completionBar"></i></span></div><div class="stat-card"><span class="stat-icon green"><i class="fa-regular fa-clock"></i></span><span><small>LAST EDITED</small><b id="lastEdited">Not yet</b></span></div></div>
+    <div class="workspace-grid"><section class="panel resumes-panel"><div class="panel-heading"><div><h3>Your resumes</h3><p>Pick up where you left off.</p></div><span class="panel-count" id="panelResumeCount">0 resumes</span></div><div id="resumeList" class="resume-list"></div></section><aside class="panel quick-panel"><div class="feature-icon purple"><i class="fa-solid fa-wand-magic-sparkles"></i></div><h3>Your career co-pilot</h3><p>Polish a summary, sharpen a project description, or find a stronger way to tell your story.</p><button class="button button-outline full-width" id="openAssistant"><i class="fa-solid fa-sparkles"></i> Open AI writing helper</button><div class="quick-note"><i class="fa-solid fa-shield-halved"></i> You choose what goes into your resume.</div></aside></div>
+  </section>
+
+  <section class="editor hidden" id="editor">
+    <div class="editor-top"><button class="button button-quiet" id="backDashboard"><i class="fa-solid fa-arrow-left"></i> Dashboard</button><div class="editor-title"><span class="save-state" id="saveState">Saved</span><input id="resumeTitle" aria-label="Resume title" value="My resume"></div><div class="editor-actions"><button class="button button-outline" id="publishBtn"><i class="fa-solid fa-globe"></i> <span>Publish portfolio</span></button><button class="button button-primary" id="printBtn"><i class="fa-solid fa-download"></i> Export PDF</button></div></div>
+    <div class="editor-layout">
+      <div class="editor-form-panel">
+        <div class="editor-tabs"><button class="editor-tab active" data-tab="details"><i class="fa-regular fa-pen-to-square"></i> Details</button><button class="editor-tab" data-tab="design"><i class="fa-solid fa-palette"></i> Design</button><button class="editor-tab" data-tab="assistant"><i class="fa-solid fa-sparkles"></i> AI helper</button></div>
+        <div class="tab-content active" id="tab-details">
+          <div class="form-section"><div class="form-section-head"><div><span class="section-index">01</span><h3>Personal details</h3></div><span class="section-hint">The essentials</span></div><div class="form-grid"><label>Full name<input data-field="name" placeholder="e.g. Jordan Davis"></label><label>Professional title<input data-field="role" placeholder="e.g. Product Designer"></label><label>Email<input data-field="email" type="email" placeholder="you@email.com"></label><label>Phone<input data-field="phone" placeholder="+1 (555) 000-0000"></label><label class="span-two">Location<input data-field="location" placeholder="City, Country"></label><label class="span-two">Profile photo URL <span class="optional">(optional)</span><input data-field="photo" type="url" placeholder="https://..."></label></div></div>
+          <div class="form-section"><div class="form-section-head"><div><span class="section-index">02</span><h3>Your introduction</h3></div><button class="text-action use-ai" data-task="summary" data-target="summary">Polish with AI <i class="fa-solid fa-wand-magic-sparkles"></i></button></div><label>Professional summary<textarea data-field="summary" rows="4" placeholder="A few sentences about your experience, strengths, and what you bring..."></textarea></label><div class="form-grid"><label class="span-two">Career objective<textarea data-field="objective" rows="3" placeholder="What kind of opportunity are you looking for?"></textarea></label></div><button class="text-action use-ai" data-task="objective" data-target="objective">Suggest an objective <i class="fa-solid fa-sparkles"></i></button></div>
+          <div class="form-section"><div class="form-section-head"><div><span class="section-index">03</span><h3>Experience</h3></div><button class="button button-small button-outline add-record" data-kind="experience"><i class="fa-solid fa-plus"></i> Add role</button></div><div id="experienceFields" class="record-list"></div><div class="form-section-head compact-head"><div><span class="section-index">04</span><h3>Internships</h3></div><button class="button button-small button-outline add-record" data-kind="internships"><i class="fa-solid fa-plus"></i> Add internship</button></div><div id="internshipsFields" class="record-list"></div></div>
+          <div class="form-section"><div class="form-section-head"><div><span class="section-index">05</span><h3>Education</h3></div><button class="button button-small button-outline add-record" data-kind="education"><i class="fa-solid fa-plus"></i> Add education</button></div><div id="educationFields" class="record-list"></div></div>
+          <div class="form-section"><div class="form-section-head"><div><span class="section-index">06</span><h3>Projects</h3></div><button class="button button-small button-outline add-record" data-kind="projects"><i class="fa-solid fa-plus"></i> Add project</button></div><div id="projectsFields" class="record-list"></div></div>
+          <div class="form-section"><div class="form-section-head"><div><span class="section-index">07</span><h3>Skills & more</h3></div></div><label>Skills <span class="optional">Separate with commas</span><input data-field="skills" placeholder="Product strategy, Figma, User research"></label><label>Soft skills <input data-field="softSkills" placeholder="Communication, Leadership, Collaboration"></label><label>Achievements <textarea data-field="achievementsText" rows="2" placeholder="Awards, milestones, recognition"></textarea></label><label>Certifications <input data-field="certificationsText" placeholder="Certification name, Issuer"></label><label>Languages <input data-field="languagesText" placeholder="English (Fluent), Spanish (Conversational)"></label><label>Hobbies & interests <input data-field="hobbies" placeholder="Photography, hiking, volunteering"></label><label>Website / LinkedIn <input data-field="links" placeholder="yourportfolio.com · linkedin.com/in/you"></label></div>
+        </div>
+        <div class="tab-content" id="tab-design"><div class="form-section"><div class="form-section-head"><div><span class="section-index">STYLE</span><h3>Choose your template</h3></div></div><div class="design-templates" id="designTemplates"></div><label>Accent color<input id="accentColor" type="color" value="#6855d9"></label><label>Font style<select id="fontChoice"><option value="DM Sans">DM Sans</option><option value="Manrope">Manrope</option><option value="Georgia">Georgia</option><option value="Arial">Arial</option></select></label><label>Text size <span id="fontSizeLabel">14px</span><input id="fontSize" type="range" min="12" max="17" value="14"></label><p class="design-note"><i class="fa-regular fa-lightbulb"></i> Your changes are saved automatically as you edit.</p></div></div>
+        <div class="tab-content" id="tab-assistant"><div class="assistant-panel"><div class="assistant-orb"><i class="fa-solid fa-sparkles"></i></div><div class="eyebrow">CAREERCOPILOT</div><h3>A thought partner for your next move.</h3><p>Share a draft or rough notes. Get a clearer, more professional version to make your own.</p><label>What would you like help with?<select id="assistantTask"><option value="summary">Professional summary</option><option value="objective">Career objective</option><option value="rewrite">Rewrite / grammar check</option><option value="skills">Skill ideas</option><option value="project">Project description</option><option value="job">Job-specific suggestions</option></select></label><textarea id="assistantInput" rows="6" placeholder="Paste a draft or jot down a few notes..."></textarea><button class="button button-primary full-width" id="generateBtn"><i class="fa-solid fa-sparkles"></i> Improve my writing</button><div id="assistantResult" class="assistant-result hidden"></div><div class="privacy-note"><i class="fa-solid fa-lock"></i><span>Suggestions are a starting point. Review every detail for accuracy before sharing.</span></div></div></div>
+      </div>
+      <div class="preview-panel"><div class="preview-toolbar"><span><i class="fa-solid fa-eye"></i> Live preview</span><span class="a4-label">A4 · Updated as you type</span></div><div class="resume-page" id="resumePreview"></div><div class="preview-hint"><i class="fa-solid fa-circle-info"></i> Use “Export PDF” to print or save your resume as a PDF.</div></div>
+    </div>
+  </section>
+
+  <div class="modal-backdrop hidden" id="authModal"><div class="auth-card" role="dialog" aria-modal="true" aria-labelledby="authTitle"><button class="modal-close" id="authClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button><a class="brand" href="#"><span class="brand-mark"><i class="fa-solid fa-shapes"></i></span><span>resume<span class="brand-light">studio</span></span></a><div class="auth-content"><div class="eyebrow">A FRESH START</div><h2 id="authTitle">Welcome back.</h2><p id="authSubtitle">Sign in and keep your story moving.</p><div class="auth-switch"><button class="active" data-auth="login">Log in</button><button data-auth="register">Create account</button></div><form id="authForm"><label id="authNameWrap" class="hidden">Your name<input id="authName" autocomplete="name" placeholder="Jordan Davis"></label><label>Email address<input id="authEmail" type="email" autocomplete="email" required placeholder="you@email.com"></label><label>Password<input id="authPassword" type="password" autocomplete="current-password" minlength="8" required placeholder="At least 8 characters"></label><div id="authError" class="form-error hidden" role="alert"></div><button class="button button-primary full-width auth-submit" id="authSubmit" type="submit">Log in <i class="fa-solid fa-arrow-right"></i></button></form><small class="auth-privacy"><i class="fa-solid fa-shield-halved"></i> Your information is private to your account.</small></div></div></div>
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+  <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+</body>
+</html>
